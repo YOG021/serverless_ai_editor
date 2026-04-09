@@ -272,21 +272,4 @@ aws dynamodb scan --table-name ImageGenerationTable
 - Increase Lambda timeout if processing large images
 - Current timeout: 60 seconds
 
-## Credits
 
-**Instructor**: Avinash Reddy Thipparthi  
-**Academy**: Aviz Academy  
-**YouTube**: [youtube.com/@avizway](https://youtube.com/@avizway)  
-**LinkedIn**: [linkedin.com/in/avizway](https://linkedin.com/in/avizway)  
-**Website**: [avizacademy.com](https://avizacademy.com)
-
-## License
-
-This project is created for educational purposes as part of AWS workshops by Aviz Academy.
-
-## Support
-
-For questions and support:
-- Visit [Aviz Academy](https://avizacademy.com)
-- Watch tutorials on [YouTube](https://youtube.com/@avizway)
-- Connect on [LinkedIn](https://linkedin.com/in/avizway)
